@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-08-30T10:08:43.159709",
+  "location": "Standard Test Conditions",
+  "system_capacity_kw": 2.3000000000000003,
+  "panel_area_m2": 10.0,
+  "annual_energy_kwh": 3312.000000000001,
+  "monthly_energy_kwh": null,
+  "lifetime_energy_kwh": 92481.51127570534,
+  "capacity_factor": 0.16438356164383564,
+  "financial_summary": null,
+  "panel_info": {
+    "type": "mono_premium",
+    "efficiency": 0.23,
+    "technology": "monocrystalline",
+    "cost_per_watt": 0.7
+  },
+  "assumptions": {
+    "performance_ratio": 0.8,
+    "annual_irradiance": 1800,
+    "degradation_rate": 0.004
+  }
+}
